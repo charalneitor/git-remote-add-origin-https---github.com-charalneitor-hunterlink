@@ -1,0 +1,39 @@
+<div class="auth-container">
+    <div class="auth-card">
+        <header>
+            <img src="assets/logo.png" alt="Hunterlink Logo" class="logo">
+            <h1>Iniciar Sesión</h1>
+            <p>Conectando talento con oportunidades</p>
+        </header>
+
+        <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+            <div class="form-field">
+                <label>Correo electrónico</label>
+                <div class="input-group">
+                    <input type="email" formControlName="email" placeholder="ejemplo@correo.com">
+
+                </div>
+            </div>
+
+            <div class="form-field">
+                <div class="label-row">
+                    <label>Contraseña</label>
+                    <a href="#" class="forgot-link">¿Olvidaste tu contraseña?</a>
+                </div>
+                <div class="input-group">
+                    <input [type]="showPassword() ? 'text' : 'password'" formControlName="password"
+                        placeholder="Introduce tu contraseña">
+
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn" [disabled]="loginForm.invalid">
+                Iniciar Sesión
+            </button>
+        </form>
+
+        <footer>
+
+        </footer>
+    </div>
+</div>

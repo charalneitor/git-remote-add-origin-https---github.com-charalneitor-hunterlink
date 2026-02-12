@@ -1,0 +1,67 @@
+.app {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+
+.sidebar {
+    background: white;
+    border-right: 1px solid #e6e9f2;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.profile {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #dfe7ff;
+}
+
+.name {
+    font-weight: 700;
+}
+
+.role {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.nav a {
+    display: block;
+    padding: 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #1f2937;
+    font-weight: 600;
+}
+
+.nav a.active {
+    background: #eaf2ff;
+    color: #2563eb;
+}
+
+.spacer {
+    flex: 1;
+}
+
+.logout {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    cursor: pointer;
+}
+
+.content {
+    padding: 30px;
+}

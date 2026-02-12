@@ -1,0 +1,29 @@
+<div class="app">
+    <aside class="sidebar">
+
+        <div class="profile">
+            <div class="avatar"></div>
+            <div>
+                <div class="name">Alex Morgan</div>
+                <div class="role">Recruiter Senior</div>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <a routerLink="/vacantes" routerLinkActive="active">
+                💼 Vacantes
+            </a>
+        </nav>
+
+        <div class="spacer"></div>
+
+        <button class="logout">
+            🚪 Cerrar sesión
+        </button>
+
+    </aside>
+
+    <main class="content">
+        <router-outlet />
+    </main>
+</div>
